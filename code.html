@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>practice-flex-box</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/btap_code/flex.css" />
+    <link rel="stylesheet" href="./code.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container-fluid bg-header">
+        <div class="container">
+          <div class="d-flex items-center justify-center">
+            <div class="logo d-flex items-center mg-r-100">
+              <img
+                src="https://www.logo.wine/a/logo/Babylon.js/Babylon.js-Logo.wine.svg"
+                alt=""
+              />
+              <span class="">Comic World</span>
+            </div>
+
+            <div class="navigation">
+              <ul class="d-flex">
+                <li class="nav-li mg-lr-18 bd-radius-header pointer trangchu">
+                  Trang chủ
+                </li>
+                <li
+                  class="nav-li mg-lr-18 bd-radius-header btn-hover sanpham relative pointer"
+                >
+                  Sản phẩm
+                  <div
+                    class="d-flex items-center dropdown-item absolute bd-radius-header"
+                  >
+                    <ul>
+                      <li class="d-flex items-center bd-radius-header">
+                        <img
+                          src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/197053ad-5569-468b-9a44-9685546c3285/dcjg90g-1463173b-87bb-430e-84d8-3c469915861d.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzE5NzA1M2FkLTU1NjktNDY4Yi05YTQ0LTk2ODU1NDZjMzI4NVwvZGNqZzkwZy0xNDYzMTczYi04N2JiLTQzMGUtODRkOC0zYzQ2OTkxNTg2MWQucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.tInGRLy3j7U_V-dm8aKMsy-A5zHoMd3GRn1SH_Q7DNE"
+                          alt=""
+                        />
+                        <span>Dragon Ball</span>
+                      </li>
+                      <li class="d-flex items-center bd-radius-header">
+                        <img
+                          src="https://fumettologica.it/wp-content/uploads/2021/06/jujutsu-kaisen.jpeg"
+                          alt=""
+                        />
+                        <span>Jujutsu kaisen</span>
+                      </li>
+                      <li class="d-flex items-center bd-radius-header">
+                        <img
+                          src="https://cdn.custom-cursor.com/db/13369/anime-spy-family-anya-forger-and-a-toy-pointer.png"
+                          alt=""
+                        />
+                        <span>Spy x Family</span>
+                      </li>
+                    </ul>
+                  </div>
+                </li>
+                <li class="nav-li mg-lr-18 bd-radius-header btn-hover pointer">
+                  Tính năng
+                </li>
+                <li class="nav-li mg-lr-18 bd-radius-header btn-hover pointer">
+                  Liên hệ
+                </li>
+              </ul>
+            </div>
+
+            <div>
+              <button
+                class="mg-l-120 white-bg login-button pointer bd-radius-header pd-btn-header"
+              >
+                Đăng Nhập
+              </button>
+              <button
+                class="green-btn white-font pointer buy-button bd-radius-header pd-btn-header"
+              >
+                Mua ngay
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <!----------------------------------->
+    <section>
+      <div class="container-fluid">
+        <div class="container">
+          <div class="photo">
+            <img
+              class="a"
+              src="https://images.alphacoders.com/647/647552.jpg"
+              alt=""
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-------------------->
+    <section>
+      <div class="container-fluid">
+        <div class="container pd-content">
+          <div class="introduction d-flex items-center justify-between">
+            <h1>Dragon Ball</h1>
+            <img
+              src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/197053ad-5569-468b-9a44-9685546c3285/dcjg90g-1463173b-87bb-430e-84d8-3c469915861d.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzE5NzA1M2FkLTU1NjktNDY4Yi05YTQ0LTk2ODU1NDZjMzI4NVwvZGNqZzkwZy0xNDYzMTczYi04N2JiLTQzMGUtODRkOC0zYzQ2OTkxNTg2MWQucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.tInGRLy3j7U_V-dm8aKMsy-A5zHoMd3GRn1SH_Q7DNE"
+              alt=""
+            />
+          </div>
+          <div class="rows">
+            <div class="col-3">
+              <div class="card d-block bd-radius-header">
+                <div class="photo-product">
+                  <img
+                    src="https://i.ebayimg.com/images/g/aTsAAOSwMMxe-94F/s-l1200.webp"
+                    alt=""
+                  />
+                </div>
+                <div class="title">
+                  <div class="name">[Resin] Goku 1/4 cực nét</div>
+
+                  <div class="s1 mg-card">
+                    <div class="size">
+                      <strong>Kích thước:</strong> 40cm * 56cm * 24cm - (Dài *
+                      Cao * Sâu)
+                    </div>
+                    <div class="weight mg-card"><strong>Nặng:</strong> 3kg</div>
+                  </div>
+                  <div class="s2 mg-card">
+                    Mô hình Goku Resin kích thước 1/4 cực nét, đầy đủ phụ kiện,
+                    box. Nếu anh em cần mod led thì vui lòng liên hệ shop khi
+                    order nha.
+                  </div>
+                  <a
+                    href="#!"
+                    class="add mg-card green-btn cart pd-buy d-flex justify-center items-center bd-radius-header"
+                  >
+                    <span class="white-font">Thêm vào giỏ</span>
+                    <i class="bx bx-cart-alt"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-3">
+              <div class="card d-block bd-radius-header">
+                <div class="photo-product">
+                  <img
+                    src="https://media.karousell.com/media/photos/products/2022/4/8/original_dragonball_goku_super_1649412048_ec3eb94f_progressive.jpg"
+                    alt=""
+                  />
+                </div>
+                <div class="title">
+                  <div class="name">[Resin] Goku SSJ 4 1/4 cực nét</div>
+
+                  <div class="s1 mg-card">
+                    <div class="size">
+                      <strong>Kích thước:</strong> 22cm * 56cm * 22cm - (Dài *
+                      Cao * Sâu)
+                    </div>
+                    <div class="weight mg-card"><strong>Nặng:</strong> 3kg</div>
+                  </div>
+                  <div class="s2 mg-card">
+                    Mô hình Goku Resin kích thước 1/4 cực nét, đầy đủ phụ kiện,
+                    box. Nếu anh em cần mod led thì vui lòng liên hệ shop khi
+                    order nha.
+                  </div>
+                  <a
+                    href="#!"
+                    class="add mg-card green-btn cart pd-buy d-flex justify-center items-center bd-radius-header"
+                  >
+                    <span class="white-font">Thêm vào giỏ</span>
+                    <i class="bx bx-cart-alt"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-3">
+              <div class="card d-block bd-radius-header">
+                <div class="photo-product">
+                  <img
+                    src="https://www.clubhousestatues.com/cdn/shop/files/B169DB90-2CDC-4AB7-AE16-57A43041367E.jpg?v=1703168952&width=1946"
+                    alt=""
+                  />
+                </div>
+                <div class="title">
+                  <div class="name">[Resin] Broly</div>
+
+                  <div class="s1 mg-card">
+                    <div class="size">
+                      <strong>Kích thước:</strong> 24cm * 42cm * 14cm - (Dài *
+                      Cao * Sâu)
+                    </div>
+                    <div class="weight mg-card">
+                      <strong>Nặng:</strong> 2,1kg
+                    </div>
+                  </div>
+                  <div class="s2 mg-card">
+                    Mô hình Broly Resin cực nét, đầy đủ phụ kiện, box. Nếu anh
+                    em cần mod led thì vui lòng liên hệ shop khi order nha.
+                  </div>
+                  <a
+                    href="#!"
+                    class="add mg-card green-btn cart pd-buy d-flex justify-center items-center bd-radius-header"
+                  >
+                    <span class="white-font">Thêm vào giỏ</span>
+                    <i class="bx bx-cart-alt"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-3">
+              <div class="card d-block bd-radius-header">
+                <div class="photo-product">
+                  <img
+                    src="https://cdn11.bigcommerce.com/s-ttxokgrlfn/images/stencil/1280x1280/products/1909/13134/_20231012202426__22780.1697114997.jpg?c=1"
+                    alt=""
+                  />
+                </div>
+                <div class="title">
+                  <div class="name">[Resin] Vegeta bán thân</div>
+
+                  <div class="s1 mg-card">
+                    <div class="size">
+                      <strong>Kích thước:</strong> 28cm * 37cm * 15cm - (Dài *
+                      Cao * Sâu)
+                    </div>
+                    <div class="weight mg-card">
+                      <strong>Nặng:</strong> 1,6kg
+                    </div>
+                  </div>
+                  <div class="s2 mg-card">
+                    Mô hình Vegeta bán thân Resin nét, đầy đủ phụ kiện, box.
+                    Hàng nét đến từng sợi tóc nhé anh em. Hàng order trước từ 7
+                    -15 ngày nha.
+                  </div>
+                  <a
+                    href="#!"
+                    class="add mg-card green-btn cart pd-buy d-flex justify-center items-center bd-radius-header"
+                  >
+                    <span class="white-font">Thêm vào giỏ</span>
+                    <i class="bx bx-cart-alt"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="container dropdown"></div>
+  </body>
+</html>
